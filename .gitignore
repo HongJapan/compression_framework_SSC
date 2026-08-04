@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Logs
+logs/
+*.log
+
+# Cache
+cache/
+*_cache/
+
+# Outputs
+outputs/
+compression_outputs/
+compression_cache/
+
+# Generated files
+*.pdf
+*.aux
+*.log
+*.toc
+*.out
+*.synctex.gz
+
+# OS files
+.DS_Store

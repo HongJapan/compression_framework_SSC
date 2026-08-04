@@ -1,0 +1,8 @@
+openai
+google-generativeai
+PyMuPDF
+pylatex
+jinja2
+numpy
+pandas
+tqdm
